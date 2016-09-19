@@ -1,0 +1,1 @@
+[Meir Ezra](http://www.guaranteed-prosperity.com/) is one of the leading names in the industry who has years of experience as an entrepreneur across a wide range of industries and fields. When it comes to his innovative mind, Meir Ezra has introduced numerous technological products.
