@@ -1,0 +1,1 @@
+[Deborah Ferrari](http://deborahferrari.biz/) is an internationally known Shoe Designer, who has offered a new meaning to the shoe designing. She has established her distinct identity in the industry through her creative and outstanding designs. She has been part of the industry for more than a decade and this helped her to understand all the aspects of working as a designer. 
